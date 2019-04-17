@@ -1,7 +1,6 @@
 Welcome to the Boomerang wiki!
 # Boomerang
-Boomerang is a free Unity3D asset package for game developers and designers to use in their projects. 
-<br>Easily fine-tune any game object to oscillate creatively in the Unity game engine!
+Boomerang is a free Unity3D asset package for game developers and designers to use in their projects. Easily fine-tune any game object to oscillate creatively in the Unity game engine!
 
 ## Instructions
 <ol>
